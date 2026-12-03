@@ -85,3 +85,233 @@ header > nav > ul > div > span > i {
   opacity: 1 !important;
   visibility: visible !important;
 }
+main > img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem auto;
+  border-radius: 12px;
+}
+.cartProduct {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* gap: 20px; */
+  padding: 10px 5%;
+}
+.cart {
+  height: 420px;
+  overflow: hidden;
+  border: 0.5px solid gainsboro;
+  padding: 12px;
+}
+.cart > img {
+  width: 100%;
+  height: 60%;
+  object-fit: contain;
+}
+.cart > h3 {
+  font-size: 14px;
+  margin: 5px 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.cart > span {
+  opacity: 0.7;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 5px 10px;
+}
+.cart > .price {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.cart > .price > .discount {
+  font-weight: 500;
+  text-decoration: line-through gray;
+  text-decoration-thickness: 1px;
+}
+.cart > .price > span:last-child {
+  font-weight: 900;
+}
+.cart > .price > p {
+  padding: 1px 15px;
+  background-color: #e11d48;
+  border-radius: 8px;
+  color: white;
+  font-weight: 500;
+  margin-top: 1%;
+  margin-bottom: 1%;
+}
+
+/* ============================= */
+/* FETCH PRODUCTS SECTION */
+/* ============================= */
+
+.card {
+  width: 90%;
+  margin: 60px auto;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  direction: rtl;
+}
+
+/* PRODUCT CARD */
+
+.card .cart {
+  position: relative;
+  height: 440px;
+  padding: 18px;
+  background-color: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.35s ease;
+  cursor: pointer;
+}
+
+.card .cart:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  border-color: #d1d5db;
+}
+
+/* PRODUCT IMAGE */
+
+.card .cart img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  padding: 10px;
+  background-color: #fafafa;
+  border-radius: 12px;
+  transition: transform 0.4s ease;
+}
+
+.card .cart:hover img {
+  transform: scale(1.06);
+}
+
+/* PRODUCT BRAND */
+
+.card .cart > span {
+  display: block;
+  margin: 15px 5px 5px;
+  color: #888;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* PRODUCT NAME */
+
+.card .cart h3 {
+  width: 100%;
+  margin: 8px 5px;
+  color: #222;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.8;
+  text-align: right;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* PRICE SECTION */
+
+.card .cart .price {
+  width: 100%;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  padding: 10px 5px 5px;
+}
+
+/* OLD PRICE */
+
+.card .cart .price .discount {
+  color: #999;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: line-through;
+  text-decoration-color: #ef4444;
+}
+
+/* DISCOUNT BADGE */
+
+.card .cart .price p {
+  display: inline-block;
+  padding: 5px 13px;
+  background: #fee2e2;
+  color: #dc2626;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+/* FINAL PRICE */
+
+.card .cart .price span:last-child {
+  color: #111827;
+  font-size: 17px;
+  font-weight: 900;
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN */
+/* ============================= */
+
+@media (max-width: 1100px) {
+  .card {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+}
+
+@media (max-width: 800px) {
+  .card {
+    grid-template-columns: repeat(2, 1fr);
+    width: 94%;
+    gap: 15px;
+  }
+
+  .card .cart {
+    height: 410px;
+  }
+
+  .card .cart img {
+    height: 210px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 96%;
+  }
+
+  .card .cart {
+    height: 370px;
+    padding: 10px;
+  }
+
+  .card .cart img {
+    height: 175px;
+  }
+
+  .card .cart h3 {
+    font-size: 12px;
+  }
+
+  .card .cart .price span:last-child {
+    font-size: 14px;
+  }
+}
