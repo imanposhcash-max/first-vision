@@ -23,13 +23,7 @@ leftEl.addEventListener("click", () => {
 });
 const divEl = document.querySelector(".card");
 fetch(
-  "https://www.khanoumi.com/api/ntl/v1/products?cat_id=143&analytics_tag=CategoryPLP&page_size=72&ut=1f22b9fa-6a7f-4c8c-9ed7-bb881ca91698",
-  {
-    method: "GET",
-    headers: {
-      "content-type": "application/json",
-    },
-  },
+  "https://www.khanoumi.com/api/ntl/v1/products?cat_id=143&analytics_tag=CategoryPLP&page_size=72&ut=1f22b9fa-6a7f-4c8c-9ed7-bb881ca91698"
 )
   .then((res) => res.json())
   .then((data) => {
